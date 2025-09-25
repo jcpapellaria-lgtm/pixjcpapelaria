@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>PIX João Carlos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    function copiar() {
+      navigator.clipboard.writeText("36.922.831/0001-68").then(() => {
+        alert("✅ CNPJ PIX copiado para a área de transferência!");
+      });
+    }
+    window.onload = copiar;
+  </script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background: #f5f5f5;
+    }
+    .card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card h1 {
+      font-size: 20px;
+      margin-bottom: 15px;
+    }
+    .card button {
+      background: #25d366;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .card button:hover {
+      background: #1ebc57;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>PIX João Carlos</h1>
+    <p>CNPJ: <strong>36.922.831/0001-68</strong></p>
+    <button onclick="copiar()">📋 Copiar CNPJ PIX</button>
+  </div>
+</body>
+</html>
